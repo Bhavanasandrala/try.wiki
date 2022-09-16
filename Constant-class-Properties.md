@@ -1,8 +1,9 @@
-#Constant-class-properties
+# Constant-class-properties  
 To make class properties read-only, a const specifier is used. Since class objects are dynamic in nature, SystemVerilog provides two types of constants
 
-1.Global constants
-2.Instance constants
+1.Global constants  
+2.Instance constants  
+
 In both we use the 'const' keyword to declare the constant values.
 
 ## 1.Global Constants:
