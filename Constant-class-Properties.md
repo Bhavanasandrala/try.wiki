@@ -6,7 +6,7 @@ To make class properties read-only, a const specifier is used. Since class objec
 
 In both we use the 'const' keyword to declare the constant values.
 
-## 1.Global Constants:
+## 1.Global Constants
 During variable declaration, an initial value is assigned, such class properties known as global constants. The value of a variable can not be changed after the declaration of the variable.
 
 
@@ -17,7 +17,7 @@ int a;
 endclass  
 
 
-## 2.Instance Constants:
+## 2.Instance Constants
 During variable declaration, an initial value is not assigned, such class properties are known as instance constants. An instance constant allows a user to assign value in run time only once in the class constructor.
 
 **syntax**:  
