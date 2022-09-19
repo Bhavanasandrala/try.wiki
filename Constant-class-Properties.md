@@ -7,16 +7,15 @@ To make class properties read-only, a const specifier is used. Since class objec
 In both we use the 'const' keyword to declare the constant values.
 
 ## 1.Global Constants
-During variable declaration, an initial value is assigned, such class properties known as global constants. The value of a variable can not be changed after the declaration of the variable.
-
-![Untitled Diagram drawio (9)](https://user-images.githubusercontent.com/110509375/190963392-00671b65-63d5-4458-a32c-5f8e0bf8f00c.png)
-
+During variable declaration, an initial value is assigned, such class properties known as global constants. The value of a variable can not be changed after the declaration of the variable
 
 **syntax**:  
 class example;  
 int a;  
 **const** int b=2;  
 endclass  
+
+![Untitled Diagram drawio (9)](https://user-images.githubusercontent.com/110509375/190967777-8d7c5fb7-4aa2-4b3e-96cd-cc7f24957c22.png)
 
 
 ## 2.Instance Constants
@@ -30,3 +29,5 @@ function new();
 b=9;  
 endfunction  
 endclass
+
+![Untitled Diagram drawio (10)](https://user-images.githubusercontent.com/110509375/190967644-b8864e28-614c-423c-8136-62554e9f1b39.png)
