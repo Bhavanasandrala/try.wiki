@@ -9,6 +9,8 @@ In both we use the 'const' keyword to declare the constant values.
 ## 1.Global Constants
 During variable declaration, an initial value is assigned, such class properties known as global constants. The value of a variable can not be changed after the declaration of the variable.
 
+![Untitled Diagram drawio (9)](https://user-images.githubusercontent.com/110509375/190963392-00671b65-63d5-4458-a32c-5f8e0bf8f00c.png)
+
 
 **syntax**:  
 class example;  
