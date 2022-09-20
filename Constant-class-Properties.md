@@ -6,6 +6,9 @@ To make class properties read-only, a const specifier is used. Since class objec
 
 In both we use the 'const' keyword to declare the constant values.
 
+![constant-class-image](https://user-images.githubusercontent.com/110509375/191166968-1969000f-16c2-43e7-9c19-73d801dc0de2.png)
+
+
 ## 1.Global Constants
 During variable declaration, an initial value is assigned, such class properties known as global constants. The value of a variable can not be changed after the declaration of the variable
 
