@@ -6,7 +6,8 @@ There are 3 types of Copying Objects
 2.Shallow copy  
 3.Deep copy  
 
-![Untitled Diagram drawio (14)](https://user-images.githubusercontent.com/110509375/191173754-9b129e7d-bf75-4d3f-b5a4-356180d27e0e.png)
+![Untitled Diagram drawio (16)](https://user-images.githubusercontent.com/110509375/191187874-0698167d-5015-4a78-ae15-676b20ea253a.png)
+
 
 ## 1.Class Assignment
 
