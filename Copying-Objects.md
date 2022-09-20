@@ -54,4 +54,7 @@ b.copy(a);
 
 In the above figure we can see p1 and p2 has different memories so if change or update any varibale only that class is updated because of different memory locations.
 
+![deep](https://user-images.githubusercontent.com/110509375/191193593-4354e560-088a-4e05-a06b-d3b4ec3511c1.png)
+
+
 
