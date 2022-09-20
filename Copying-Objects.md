@@ -39,6 +39,34 @@ b=new a;
 
 In the above figure we can that memory allocation in p1 and p2 is same but variables change is updated only in the handle variables.
 
+**code snippet**
+  
+     module shallow;  
+     pack p1;  
+     pack p2;  
+      initial begin  
+      p1 =new();  
+      $display("contents of p1");  
+      p1.display();  
+  
+      p2 =new p1;  
+      $display("contents of p2");  
+      p2.display();  
+      p2.c=56;  
+      p2.ar.a=60;  
+      p2.ar.b=90;  
+      $display("diplay contents of p1");  
+      p1.display();  
+      $display("diplay contents of p2");  
+      p2.display();  
+      end  
+     endmodule  
+
+**Output**
+
+![Untitled Diagram drawio (18)](https://user-images.githubusercontent.com/110509375/191252256-4ffdfd48-42c8-44ff-a1ec-3c8e8dfd152f.png)
+
+
 ## 3.Deep Copy
 
 SystemVerilog deep copy copies all the class members and its nested class members. That means it will copy all the members to a different memory location including the object inside the class. Any change in members of one of the class will have NO impact on another class member.
