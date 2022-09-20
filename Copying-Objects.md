@@ -21,6 +21,8 @@ b=a;
 
 ![memory allocation -class assignment](https://user-images.githubusercontent.com/110509375/191179312-d0284a74-cdb0-4014-a4e9-99a5785d6ffd.png)
 
+In the above memory allocation we have say that p1 and p2 are sharing same memory and if we change one variable in one class(p1) it will be updated in other class(p2) also.
+
 
 ## 2.Shallow Copy
 
@@ -34,6 +36,7 @@ b=new a;
 
 ![memory allocation for shallow copy](https://user-images.githubusercontent.com/110509375/191180549-5aef984e-3d20-4dc8-ae49-429ebfbde17e.png)
 
+In the above figure we can that memory allocation in p1 and p2 is same but variables change is updated only in the handle variables.
 
 ## 3.Deep Copy
 
@@ -43,4 +46,11 @@ SystemVerilog deep copy copies all the class members and its nested class member
 a=new();  
 b=new();  
 b.copy(a);  
+
+**Memory Allocation of Deep Copy**
+
+![Deepcopy](https://user-images.githubusercontent.com/110509375/191184281-b17e2055-da0b-46d7-8df6-d01f1e32bd85.png)
+
+In the above figure we can see p1 and p2 has different memories so if change or update any varibale only that class is updated because of different memory locations.
+
 
