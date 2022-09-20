@@ -3,8 +3,8 @@
 There are 3 types of Copying Objects  
 
 [1.Class Assignment](https://github.com/Bhavanasandrala/try/wiki/Copying-Objects#1class-assignment)  
-[2.Shallow copy](https://github.com/Bhavanasandrala/try/wiki/Copying-Objects/_edit#2shallow-copy)  
-[3.Deep copy](https://github.com/Bhavanasandrala/try/wiki/Copying-Objects/_edit#3deep-copy)  
+[2.Shallow copy](https://github.com/Bhavanasandrala/try/wiki/Copying-Objects/_#2shallow-copy)  
+[3.Deep copy](https://github.com/Bhavanasandrala/try/wiki/Copying-Objects/_#3deep-copy)  
 
 ![Untitled Diagram drawio (16)](https://user-images.githubusercontent.com/110509375/191187874-0698167d-5015-4a78-ae15-676b20ea253a.png)
 
