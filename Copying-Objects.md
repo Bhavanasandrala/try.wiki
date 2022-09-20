@@ -40,28 +40,28 @@ b=new a;
 In the above figure we can that memory allocation in p1 and p2 is same but variables change is updated only in the handle variables.
 
 **code snippet**
-  
-     module shallow;  
-     pack p1;  
-     pack p2;  
-      initial begin  
-      p1 =new();  
-      $display("contents of p1");  
-      p1.display();  
-  
-      p2 =new p1;  
-      $display("contents of p2");  
-      p2.display();  
-      p2.c=56;  
-      p2.ar.a=60;  
-      p2.ar.b=90;  
-      $display("diplay contents of p1");  
-      p1.display();  
-      $display("diplay contents of p2");  
-      p2.display();  
-      end  
-     endmodule  
 
+    module shallow;
+    Mirafra p1;
+    Mirafra p2;
+     initial begin
+     p1 =new();
+     $display("contents of p1");
+     p1.display();
+
+     p2 =new p1;
+     $display("contents of p2");
+     p2.display();
+     p2.c="BJT";
+     p2.ar.a="Team3";
+     p2.ar.b=4;
+     $display("diplay contents of p1");
+     p1.display();
+     $display("diplay contents of p2");
+     p2.display();
+     end
+    endmodule 
+    
 **Output**
 
 ![Untitled Diagram drawio (18)](https://user-images.githubusercontent.com/110509375/191252256-4ffdfd48-42c8-44ff-a1ec-3c8e8dfd152f.png)
@@ -81,6 +81,10 @@ b.copy(a);
 ![Deepcopy](https://user-images.githubusercontent.com/110509375/191184281-b17e2055-da0b-46d7-8df6-d01f1e32bd85.png)
 
 In the above figure we can see p1 and p2 has different memories so if change or update any varibale only that class is updated because of different memory locations.
+
+**Code snippet**  
+
+   
 
 ![Untitled Diagram drawio (17)](https://user-images.githubusercontent.com/110509375/191194036-4e5e28a6-5dba-4aad-8555-72a4cc2d90d3.png)
 
