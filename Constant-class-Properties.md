@@ -66,6 +66,18 @@ endclass
 
 **Code Snippet**
 
+    class data;
+    const int a;
+    string b;
+    function new();
+    a=5;
+    b="bhavana";
+    endfunction
+    function void display();
+     $display("a=%0d,b=%0d",a,b);
+    endfunction
+   endclass
+
 
 ![Untitled Diagram drawio (11)](https://user-images.githubusercontent.com/110509375/190968789-2041ae50-f873-4e87-9f20-72f9d352f235.png)
 
