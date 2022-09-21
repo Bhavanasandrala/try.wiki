@@ -1,11 +1,13 @@
 # Static Properties and Methods
 Class members can be created with the keyword static. class members with the keyword static are called as static class members. the class can have static properties and static methods (functions and tasks). a single copy of static variables is shared across multiple instances.
 
+![Untitled Diagram drawio (25)](https://user-images.githubusercontent.com/110509375/191484831-213dbc2c-1e17-4732-b794-9e8446091446.png)
+
 ## Static Properties
 
 The static variable declared inside a class with static keyword shares a single memory location across all class instances.  
 
-![Untitled Diagram drawio (25)](https://user-images.githubusercontent.com/110509375/191484524-06087f90-63c5-435f-8761-e0232b42625e.png)
+
 
 
 **syntax**  
