@@ -1,5 +1,8 @@
 # Virtual Methods
-SystemVerilog Methods declared with the keyword virtual are referred to as virtual methods.  
+SystemVerilog Methods declared with the keyword virtual are referred to as virtual methods.
+
+![virtual](https://user-images.githubusercontent.com/110509375/191583969-4518ca96-6726-42ab-bc95-f11e618e4150.png)
+  
 Virtual Methods are two types    
 [1.Virtual Functions](https://github.com/Bhavanasandrala/try/wiki/Virtual-Methods#virtual-function)   
 [2.Virtual Tasks](https://github.com/Bhavanasandrala/try/wiki/Virtual-Methods#virtual-task)
