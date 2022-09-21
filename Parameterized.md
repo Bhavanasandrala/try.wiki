@@ -10,6 +10,34 @@ class Vector #(parameter WIDTH=1);
 endclass  
 
 **Code Snippet**
+
+    class mirafra #(parameter int branch=32,employes=32);
+    bit [branch-1:0]b1;
+    bit [employes-1:0]b2;
+    function new();
+     b1=13;
+     b2=25;
+    endfunction
+    endclass
+    module value;
+    manipal p1;
+    manipal p2;
+     initial begin
+     p1=new();
+     $display("contents of p1 before value changes");
+     p1.disp();
+     p2=p1;//classs-assignment
+     $display("contents of p2 before value changes");
+     p2.disp();
+     p1.m.b2=4;
+     p2.x="BJT";
+     p2.y=8;
+     $display("contents of p1 after value changes");
+     p1.disp();
+     $display("contents of p2 after value changes");
+     p2.disp();
+     end
+    endmodule
 **Output**
 
 ![parameter-value](https://user-images.githubusercontent.com/110509375/191565660-b167f2c8-9d3f-411e-9a77-3e67f1440a20.png)
