@@ -18,6 +18,27 @@ int a;
 **const** int b=2;  
 endclass  
 
+**Code Snippet**
+
+initial begin
+  p1=new();
+  p1.display();
+ // p1.b=2;// invalid usage of b
+  //-------------------------------------------------------
+  //Here we assigned the b value in class properties using 'const' again we
+  //should not assign the value for 'b' even though we declared the values it throws the 
+  //errors.
+  //-------------------------------------------------------
+  p2= new p1;//shallow copy
+  p2.display();
+  p2.ar.a="BJT";
+  //p2.ar.b=8;
+  p2.d=5;
+  p2.c="TEAM";
+  p1.display();
+  p2.display();
+end
+
 ![Untitled Diagram drawio (9)](https://user-images.githubusercontent.com/110509375/190967777-8d7c5fb7-4aa2-4b3e-96cd-cc7f24957c22.png)
 
 
