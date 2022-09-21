@@ -4,7 +4,7 @@ The parameter value can be used to define a set of attributes in class. default 
 
 ## Parameterized by value
 
-**syntax**
+**syntax**  
 class Vector #(parameter WIDTH=1);   
   bit [WIDTH-1:0] data;  
 endclass  
@@ -12,7 +12,7 @@ endclass
 ## Parameterized by type(datatype)
 Datatype is parameterized in this case and can also be over ridden in instantiated.
 
-**syntax**
+**syntax**  
 class Stack #(parameter type T=int);  
   T items[64], idx=0;  
   function void push(input T val);  
