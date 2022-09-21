@@ -49,6 +49,9 @@ endclass
     p2.display();
     end
 
+**Output**  
+In the below figure you can see that value of b is '1' only because we declared it as a constant value.Even if we wan't to change the value of 'b' it throws errors.It won't take the values after it declares as constant.
+  
 ![Untitled Diagram drawio (9)](https://user-images.githubusercontent.com/110509375/190967777-8d7c5fb7-4aa2-4b3e-96cd-cc7f24957c22.png)
 
 
@@ -96,6 +99,8 @@ endclass
     t1.display();  
     t2.display();  
     end   
+
+**Output**
 
 ![Untitled Diagram drawio (11)](https://user-images.githubusercontent.com/110509375/190968789-2041ae50-f873-4e87-9f20-72f9d352f235.png)
 
