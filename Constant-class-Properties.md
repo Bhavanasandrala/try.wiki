@@ -76,8 +76,26 @@ endclass
     function void display();
      $display("a=%0d,b=%0d",a,b);
     endfunction
-   endclass
-
+    endclass  
+    initial begin  
+    t1=new();  
+    //t1.a=2;  
+    //--------------------------------------------------------------------------------------------  
+    //Here we should not assign value for the 'a' because we declared the 'a' as constant variable.   
+    //so if we assign any value to the 'a' it throws errors it won't take any value eventhough we   
+    //declared.  
+    //--------------------------------------------------------------------------------------------  
+    t1.dt.b="team";  
+    t1.display();  
+    t2= t1;//class_assignment  
+    t2.d=7;  
+    t2.display();  
+    t2.c=8;  
+    t2.d=0;  
+    t2.dt.b="BJT";  
+    t1.display();  
+    t2.display();  
+    end   
 
 ![Untitled Diagram drawio (11)](https://user-images.githubusercontent.com/110509375/190968789-2041ae50-f873-4e87-9f20-72f9d352f235.png)
 
