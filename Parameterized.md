@@ -27,6 +27,34 @@ endclass
 
 **Code Snippet**
 
+    class data #(parameter int a=128,type team=string);//parameter declaration
+    bit [a-1:0]d;
+    team c;
+    function new();
+    d=8;
+    c="Mirafra";
+    endfunction
+    endclass
+
+    module test;
+    pack t1,t2;
+     initial begin
+     t2=new();
+     $display("contents of t2 before value changes");
+     t2.display();
+     t2.dt.d=3;
+     t2.dt.c="Teams";
+     t1=new t2;//shallow copy
+     $display("contents of t1 before value changes");
+     t1.display();
+     t1.y=8;
+     t2.x="BJT";
+     $display("contents of t1 after value changes");
+     t1.display();
+     $display("contents of t2 after value changes");
+     t2.display();
+     end
+    endmodule
 
 **Output**
 
