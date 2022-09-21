@@ -20,9 +20,20 @@ b=a;
 **Memory Allocation of Class Assignment**
 
 
-![memory allocation -class assignment](https://user-images.githubusercontent.com/110509375/191179312-d0284a74-cdb0-4014-a4e9-99a5785d6ffd.png)
+![Untitled Diagram drawio (23)](https://user-images.githubusercontent.com/110509375/191420357-e3175f7b-6a01-487e-8e37-9e58886c0ef9.png)
+
+
+
+
+
+
 
 In the above memory allocation we have say that p1 and p2 are sharing same memory and if we change one variable in one class(p1) it will be updated in other class(p2) also.
+
+**Output**
+
+![class-assignment](https://user-images.githubusercontent.com/110509375/191419126-3d556014-f57e-4f96-83a3-4753769f064c.png)
+
 
 
 ## 2.Shallow Copy
