@@ -5,6 +5,18 @@ To override a method means that given a base class with a method, we can define 
 
 **Code Snippet**
 
+     module over_riding;
+     BJT c;
+      initial begin
+      c=new();
+      c.place = "mirafra";
+      c.Team="BJT";//over-riding parent-class members 
+      c.members = 8;
+      c.place="Manipal";
+      $display("contents after over-riding");
+      c.display();
+      end
+     endmodule
 
 
 **Output**
