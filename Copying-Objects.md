@@ -30,6 +30,30 @@ b=a;
 
 In the above memory allocation we have say that p1 and p2 are sharing same memory and if we change one variable in one class(p1) it will be updated in other class(p2) also.
 
+**Code Snippet**
+
+    module assignment;
+    Mirafra p1;  
+    Mirafra p2;  
+
+    initial begin
+    p1=new();
+    $display("contents of p1 before changes");
+    p1.display();
+    p2=p1;
+    $display("contents of p2 before changes");
+    p2.display();
+    p2.c="BJT";
+    p2.pk.a="Team3";
+    p2.pk.b=4;
+    p2.d=8;
+    $display("contents of p1 after changes");
+    p1.display();
+    $display("contents of p2 after changes");
+    p2.display();
+    end
+    endmodule
+
 **Output**
 
 ![class-assignment](https://user-images.githubusercontent.com/110509375/191419126-3d556014-f57e-4f96-83a3-4753769f064c.png)
