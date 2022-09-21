@@ -37,6 +37,11 @@ A function declared with a virtual keyword before the function keyword is referr
      //pp1.display();
      end
     endmodule
+
+**Output**
+
+![virtual-function](https://user-images.githubusercontent.com/110509375/191581515-4db81e3d-30be-48a9-9dd4-b242b5a49cfc.png)
+
 ## Virtual Task
 
 Task declared with a virtual keyword before the task keyword is referred to as virtual task
