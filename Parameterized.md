@@ -9,6 +9,12 @@ class Vector #(parameter WIDTH=1);
   bit [WIDTH-1:0] data;  
 endclass  
 
+**Code Snippet**
+**Output**
+
+![parameter-value](https://user-images.githubusercontent.com/110509375/191565660-b167f2c8-9d3f-411e-9a77-3e67f1440a20.png)
+
+
 ## Parameterized by type(datatype)
 Datatype is parameterized in this case and can also be over ridden in instantiated.
 
@@ -18,3 +24,12 @@ class Stack #(parameter type T=int);
   function void push(input T val);  
   function T pop();  
 endclass  
+
+**Code Snippet**
+
+
+**Output**
+
+![parameter-type](https://user-images.githubusercontent.com/110509375/191565742-fb634e67-6592-4119-af22-5b065b5d3b36.png)
+
+
