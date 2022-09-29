@@ -4,24 +4,26 @@ Welcome to the try wiki!
 |**classes and oops**|Description|
 |:-------------------|:----------|
 |[1.class]()||
-|[2.object]()||
-|[3.this]()||
-|[4.super]()||
-|[5.extern]()||
-|[6.Constant class properties]()||
-|[7.copying objects]()||
-|[8.parameterized classes]()||
-|[9.virtual methods]()||
-|[10.static properties and methods]()||
-|[11.Over riding class members]()||
-|[12.inheritance]()||
-|[13.polymorphism]()||
-|[14.Encapsulation]()||
-|[15.Abstraction]()||
-|[16.Interface classes]()||
-|[17.chaining constructors]()||
-|[18.extends vs implements]()||
-|[Out-of-block declaration]()||
-|[Casting & object reference assignments]()||
-|[Diamond relationship]()||
-|[Partial implementation]()||
+|[2.class handle]()||
+|[class constructor]()||
+|[3.object]()||
+|[4.this]()||
+|[5.super]()||
+|[6.extern]()||
+|[7.Constant class properties]()||
+|[8.copying objects]()||
+|[9.parameterized classes]()||
+|[10.virtual methods]()||
+|[11.static properties and methods]()||
+|[12.Over riding class members]()||
+|[13.inheritance]()||
+|[14.polymorphism]()||
+|[15.Encapsulation]()||
+|[16.Abstraction]()||
+|[17.Interface classes]()||
+|[18.chaining constructors]()||
+|[19.extends vs implements]()||
+|[20.Out-of-block declaration]()||
+|[21.Casting & object reference assignments]()||
+|[22.Diamond relationship]()||
+|[23.Partial implementation]()||
