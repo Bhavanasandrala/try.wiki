@@ -1,24 +1,45 @@
 # File Handling
 System verlilog allows us to read and write files in the system or disk.
-We will have different file operations in system verilog
-1.fopen()
-2.fclose()
-3.read and write file operations
-4.Read and append 
-## fopen()
+
+We will have different file operations in system verilog  
+1.$fopen()  
+2.$fclose()  
+3.$fdisplay()  
+4.$fgets()  
+5.$fscanf()  
+6.$rewind()  
+7.$sscanf()  
+8.feof()  
+9.$readmemb()    
+10.$readmemh()  
+11.
+
+## $fopen()
 A file can be opened for either read or write using the $fopen() system task.This task will return a datatype handle called a file descriptor. This handle should be used to read and write into that file until it is closed.  
 
 **syntax**  
-
 `datatype filehandle`  
 `filehandle = fopen("filename","r")`
 
-## fclose()
-The file descriptor(handle) is closed is using fclose.  
+## $fclose()
+The file descriptor(handle) is closed is using fclose.
+  
 **syntax**   
 `fclose(filehandle)`
 
-Types of file operations  
+## $fdisplay()
+
+## $fgets()
+
+## fscanf()  
+
+
+## $sscanf()  
+
+
+## $rewind
+
+## Types of modes  
 We will have read ,write and append modes in the file operations.  
 
 |Argument | Description|
@@ -29,5 +50,6 @@ We will have read ,write and append modes in the file operations.
 "r+" | Open for update (reading and writing)
 "w+" | Truncate or create for update
 "a+" | Append, open or create for update at EOF(end of file)
+
 
 
