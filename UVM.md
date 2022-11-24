@@ -24,3 +24,15 @@ If we want tpo change the verbosity from the medium we can change it by using se
 `uvm_top.set_report_verbosity_level(UVM_verbositylevel)`
 
 eg:`uvm_top.set_report_verbosity_level(UVM_HIGH)`
+
+## Stimulus generation
+
+**Sequence_item flow**
+
+S.No. | Sequence | Driver
+-- | -- | --
+1. | Wait for the request from the driver | Send the request to get the sequence item.
+2. | Generate the transaction(sequence item) | Wait for the sequence item.
+3. | Gives the sequence item to the driver | Drives the sequence item to DUT.
+4. | Wait for acknowledgement or response | Send the acknowledgement or response
+
