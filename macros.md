@@ -10,7 +10,7 @@
 |we can't give datatypes in macros|we can use and change datatype in parameters|
 |Macros can have multiple lines| multiple lines cannot be possible here because parameter is just like declaring variables |
 |Macros(`define) can be used  in command line | parameters cannot be used in command line|
-
+|We cannot use  "=" and equations in macros | Equations and "=" are used in paramters|
 ## Execution stage of macros and parameters
 
 ![Untitled Diagram drawio (44)](https://user-images.githubusercontent.com/110509375/208600538-05875a31-1ca6-43ad-b0b5-7840cda420c7.png) 
@@ -73,6 +73,7 @@ initial begin
 end
 endmodule
 ```
+we  can give inputs to macros in command line interface using `-timescale 1ns/1ns +define+name=20` in compile options .
 
 
 
