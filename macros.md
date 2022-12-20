@@ -10,7 +10,7 @@
 |we can't give datatypes in macros|we can use and change datatype in parameters|
 |Macros can have multiple lines| multiple lines cannot be possible here because parameter is just like declaring variables |
 |Macros(`define) can be used  in command line | parameters cannot be used in command line|
-|We cannot use  "=" and equations in macros | Equations and "=" are used in paramters|
+
 ## Execution stage of macros and parameters
 
 ![Untitled Diagram drawio (44)](https://user-images.githubusercontent.com/110509375/208600538-05875a31-1ca6-43ad-b0b5-7840cda420c7.png) 
@@ -20,8 +20,8 @@
   
 ### Parameters used in macros     
 ```
-parameter data = 5;
-`define  DATA data
+parameter data = 5; //data will be replaced by value 5 in Elaboration
+`define  DATA data // in pre-compilation `DATA will be replaced with data
 module tb();
   int a,b;
   initial begin
@@ -38,8 +38,8 @@ endmodule
 In the above code the parameter value of data =5 is used in the macro `DATA    
 ### Macros used in parameters  
 ```  
-`define  DATA 25
-parameter data = `DATA;
+`define  DATA 25           // in pre-compilation `DATA will be replaced with 25.
+parameter data = `DATA;   //data will be replaced by value 25 in Elaboration .
 
 module tb();
   int a,b;
