@@ -20,8 +20,8 @@
   
 ### Parameters used in macros     
 ```
-parameter data = 5;
-`define  DATA data
+parameter data = 5; // data will be replaced by value 5 in Elaboration
+`define  DATA data // in pre-compilation `DATA will be replaced with data
 module tb();
   int a,b;
   initial begin
@@ -44,8 +44,8 @@ parameter data = `DATA;
 module tb();
   int a,b;
   initial begin
-    $display("data=%0d",data);
-    $display("DATA=%0d",`DATA);
+    $display("data=%0d",data); // in pre-compilation `DATA will be replaced with 25.
+    $display("DATA=%0d",`DATA); // data will be replaced by value 25 in Elaboration 
     
      a = data +5;
      b= `DATA + 2;
